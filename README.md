@@ -1,2 +1,2 @@
-# SτAU
-The OFFICIAL SτAU homepage.
+# Cosmiway Labs
+The OFFICIAL Cosmiway Labs homepage.
